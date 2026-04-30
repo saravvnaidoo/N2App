@@ -33,7 +33,4 @@ The **calculateRefillCost** function works out how many litres you need
 to fill a 15 litre tank and multiplies that by the current petrol price 
 to give you the total cost.
 
-## Developer Notes
-- **Developer:** Your Name Here
-- **Module:** Mobile Application Development
-- **Date:** April 2026
+
